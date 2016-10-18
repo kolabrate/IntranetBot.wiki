@@ -1,0 +1,1 @@
+IntranetBot - The solution will enable the end user to chat with intranet using SMS.
